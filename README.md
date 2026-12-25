@@ -2,7 +2,7 @@
 
 **Created by Dina Torabi** — GitHub: [@Dinameat](https://github.com/Dinameat)
 
-> **Attribution:** This project was designed and built by Dina Torabi. If you reuse or adapt the code, please keep this credit and link back to [@Dinameat/wear-ledger](https://github.com/Dinameat/wear-ledger). Released under the [MIT License](LICENSE).
+> **Attribution:** This project was designed and built by Dina Torabi. If you reuse or adapt the code, please keep this credit and link back to [@Dinameat/wear-ledger](https://github.com/Dinameat/wear-ledger). Released under the [GNU GPL v3.0 or later](LICENSE): modified versions must stay open source under the same license and keep the author's name.
 
 A small, educational Python project that turns a **synthetic** wardrobe list and a wear log into simple wardrobe-usage insights: what you actually wear, what sits unused, and what it costs per wear.
 > **Status:** v0.1.0 — working CLI, 28 tests passing. All data is made up for practice, not a real wardrobe. Standard library only, Python 3.9+.
@@ -103,4 +103,4 @@ No installation is needed (standard library only). `pyproject.toml` and the GitH
 
 ## Author & License
 
-Created by **Dina Torabi** ([@Dinameat](https://github.com/Dinameat)). Licensed under the [MIT License](LICENSE) — you may use and adapt it, including commercially, as long as the copyright notice and credit to Dina Torabi are kept.
+Created by **Dina Torabi** ([@Dinameat](https://github.com/Dinameat)). Licensed under the [GNU General Public License v3.0 or later](LICENSE) (GPL-3.0-or-later). You may use, modify and share it, including commercially, but any copy or modified version must keep the copyright notice and credit to Dina Torabi, and anything you distribute based on it must stay under the same GPL license with its source code available. You may not claim you wrote it or remove the author's name.

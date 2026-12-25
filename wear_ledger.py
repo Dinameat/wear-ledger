@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """WearLedger: educational CLI for synthetic wardrobe usage and cost-per-wear.
 Author: Dina Torabi (https://github.com/Dinameat)
+Copyright (c) 2026 Dina Torabi. Licensed under GPL-3.0-or-later (see LICENSE).
 """
 
 from __future__ import annotations
