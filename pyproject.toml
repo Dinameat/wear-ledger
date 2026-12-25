@@ -6,6 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "wear-ledger"
 version = "0.1.0"
 description = "Educational CLI for synthetic wardrobe usage and cost-per-wear analysis."
+authors = [{ name = "Dina Torabi" }]
+license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []

@@ -1,3 +1,4 @@
+# Author: Dina Torabi (https://github.com/Dinameat)
 import io
 import json
 import tempfile

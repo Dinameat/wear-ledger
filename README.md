@@ -1,4 +1,9 @@
 # WearLedger
+
+**Created by Dina Torabi** — GitHub: [@Dinameat](https://github.com/Dinameat)
+
+> **Attribution:** This project was designed and built by Dina Torabi. If you reuse or adapt the code, please keep this credit and link back to [@Dinameat/wear-ledger](https://github.com/Dinameat/wear-ledger). Released under the [MIT License](LICENSE).
+
 A small, educational Python project that turns a **synthetic** wardrobe list and a wear log into simple wardrobe-usage insights: what you actually wear, what sits unused, and what it costs per wear.
 > **Status:** v0.1.0 — working CLI, 28 tests passing. All data is made up for practice, not a real wardrobe. Standard library only, Python 3.9+.
 
@@ -95,3 +100,7 @@ No installation is needed (standard library only). `pyproject.toml` and the GitH
 - فقط از دادهٔ ساختگی استفاده کن و آن را دادهٔ واقعی معرفی نکن.
 - این یک ابزار آموزشی است، نه توصیهٔ خرید یا تحلیل واقعی کمد لباس.
 - بدون هوش مصنوعی و بدون وابستگی خارجی؛ فقط کتابخانهٔ استاندارد پایتون.
+
+## Author & License
+
+Created by **Dina Torabi** ([@Dinameat](https://github.com/Dinameat)). Licensed under the [MIT License](LICENSE) — you may use and adapt it, including commercially, as long as the copyright notice and credit to Dina Torabi are kept.
