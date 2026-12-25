@@ -1,0 +1,15 @@
+item_id,name,category,fabric,purchase_date,price_eur
+top_01,white cotton shirt,top,cotton,2024-03-12,39.9
+top_02,navy merino sweater,top,merino wool,2024-10-02,79.0
+top_03,beige linen blouse,top,linen,2025-04-18,49.5
+top_04,black ribbed tank,top,ribbed cotton,2025-06-01,19.9
+bottom_01,navy wool trousers,bottom,wool,2024-09-20,89.0
+bottom_02,beige cotton chinos,bottom,cotton twill,2025-03-05,59.9
+bottom_03,blue denim jeans,bottom,denim,2024-01-15,69.0
+bottom_04,black wide-leg trousers,bottom,viscose,2025-11-10,74.0
+outer_01,camel wool coat,outerwear,wool,2023-11-01,189.0
+outer_02,navy technical shell,outerwear,technical fabric,2025-10-12,129.0
+shoes_01,black leather loafers,shoes,leather,2024-02-08,110.0
+shoes_02,white leather sneakers,shoes,leather,2025-05-20,95.0
+shoes_03,brown suede derby shoes,shoes,suede,2023-12-03,120.0
+acc_01,tan leather tote,accessory,leather,2024-06-14,85.0

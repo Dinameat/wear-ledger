@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wear-ledger"
+version = "0.1.0"
+description = "Educational CLI for synthetic wardrobe usage and cost-per-wear analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+wear-ledger = "wear_ledger:main"
+
+[tool.setuptools]
+py-modules = ["wear_ledger"]
